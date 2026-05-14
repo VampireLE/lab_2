@@ -1,0 +1,14 @@
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\bin\Debug\net10.0\Lab.Part2.Library.deps.json
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\bin\Debug\net10.0\Lab.Part2.Library.runtimeconfig.json
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\bin\Debug\net10.0\Lab.Part2.Library.dll
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\bin\Debug\net10.0\Lab.Part2.Library.pdb
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\Lab.Part2.Library.csproj.AssemblyReference.cache
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\Lab.Part2.Library.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\Lab.Part2.Library.AssemblyInfoInputs.cache
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\Lab.Part2.Library.AssemblyInfo.cs
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\Lab.Part2.Library.csproj.CoreCompileInputs.cache
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\Lab.Part2.Library.dll
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\refint\Lab.Part2.Library.dll
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\Lab.Part2.Library.pdb
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\Lab.Part2.Library.genruntimeconfig.cache
+c:\Users\user\Desktop\labs\2 new\src\Lab.Part2.Library\obj\Debug\net10.0\ref\Lab.Part2.Library.dll
